@@ -13,8 +13,10 @@ GET
 ### parameters
 **optional(두 파라미터 중 하나를 받는다)**
 
-1. lat, lng : 지오코딩으로 위도 경도값을 주소로 변환하여 Text Search, 주소값 string으로 DB에서 Search
-2. keyword : Google api Text Search / string으로 DB에서 Search
+1. `lat, lng`    
+지오코딩으로 위도 경도값을 주소로 변환하여 Google api Text Search / 주소값 string으로 DB에서 Search
+2. `keyword`    
+Google api Text Search / keyword string으로 DB에서 Search
 
 ### 반환
 장소 검색 결과를 반환한다. 
