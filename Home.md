@@ -67,6 +67,7 @@ POST
 
 - name(지도 이름)
 - description(지도 설명)
+- is_private(공개 여부)
 
 ### 반환
 생성된 map 객체를 반환한다. 
@@ -122,6 +123,26 @@ Resource | GET | POST | PATCH | DELETE |
 
 ### method
 POST
+
+### parameters
+
+
+### 반환
+생성된 장소 반환
+
+## 장소 조회
+### 요청 주소
+`/api/place/`
+
+### method
+GET
+
+### 반환
+장소 리스트 반환
+
+
+
+
 
 
 # Pin
