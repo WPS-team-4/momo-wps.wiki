@@ -3,7 +3,6 @@ Resource | GET |
 --- | --- |
 /api/search/ | 장소 검색 |
 
-## 장소 검색
 ### 요청주소
 `/api/search/`
 
@@ -32,7 +31,6 @@ Resource | GET |
 --- | --- |
 /api/search-map/ | 지도 검색 |
 
-## 지도 검색
 ### 요청 주소
 `/api/search-map/`
 
@@ -92,6 +90,24 @@ map list 반환
 - name(지도 이름)
 - description(지도 설명)
 - pin(해당 지도에 있는 pin)
+
+
+## Map 수정
+
+### 요청 주소
+`/api/map/{mapId}`
+
+### method
+PATCH
+
+### parameters
+**optional**
+
+- name
+- description
+
+### 반환
+수정된 map 반환
 
 
 # Place
