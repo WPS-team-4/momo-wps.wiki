@@ -5,7 +5,10 @@ Resource | GET |
 
 ## 장소 검색
 ### 요청주소
-`/api/search`
+`/api/search/`
+
+### method
+GET
 
 ### parameters
 **optional(두 파라미터 중 하나를 받는다)**
