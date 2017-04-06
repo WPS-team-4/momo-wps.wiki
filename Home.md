@@ -1,7 +1,7 @@
 # Search
 Resource | GET |
 --- | --- |
-/map/ | 지도 리스트 |
+/api/search/ | 장소 검색 |
 
 ## 장소 검색
 ### 요청주소
