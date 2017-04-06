@@ -26,13 +26,13 @@ Google api Text Search / `keyword` string으로 DB에서 Search
 - lat
 - lng
 
-# Search Map
+# Search Map and User
 Resource | GET |
 --- | --- |
-/api/search-map/ | 지도 검색 |
+/api/search-main/ | 지도 검색 |
 
 ### 요청 주소
-`/api/search-map/`
+`/api/search-main/`
 
 ### method
 GET
@@ -40,14 +40,19 @@ GET
 ### parameters
 
 - `keyword`   
-`keyword` string으로 Map 테이블 name, description 필드에서 조회.
+`keyword` string으로 Map 테이블 name, description 필드에서 조회 / User테이블 username 필드에서 조회
 
 ### 반환
-검색에 일치하는 map 반환
+1. 검색에 일치하는 map 반환
 
 - author
 - name(지도 이름)
 - description(지도 설명)
+
+2. 검색에 일치하는 user 반환
+
+- username
+- profile_image
 
 
 # Map
