@@ -71,7 +71,6 @@ POST
 - description(지도 설명)
 
 ### 반환
-
 생성된 map 객체를 반환한다. 
 
 - author(pk, username, profile image)
@@ -81,16 +80,18 @@ POST
 ## Map 조회
 
 ### 요청 주소
-`/api/map/{mapID}`
+`/api/map/`
+
+### method
+GET
 
 ### 반환
+map list 반환
 
 - author
 - name(지도 이름)
 - description(지도 설명)
 - pin(해당 지도에 있는 pin)
-
-
 
 
 # Place
