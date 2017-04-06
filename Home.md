@@ -14,9 +14,9 @@ GET
 **optional(두 파라미터 중 하나를 받는다)**
 
 1. `lat, lng`    
-지오코딩으로 위도 경도값을 주소로 변환하여 Google api Text Search / 주소값 string으로 DB에서 Search
+지오코딩으로 `lat, lng`를 주소로 변환하여 Google api Text Search / 주소값 string으로 DB에서 Search
 2. `keyword`    
-Google api Text Search / keyword string으로 DB에서 Search
+Google api Text Search / `keyword` string으로 DB에서 Search
 
 ### 반환
 장소 검색 결과를 반환한다. 
@@ -26,6 +26,31 @@ Google api Text Search / keyword string으로 DB에서 Search
 - 주소
 - lat
 - lng
+
+# Search Map
+Resource | GET |
+--- | --- |
+/api/search-map/ | 지도 검색 |
+
+## 지도 검색
+### 요청 주소
+`/api/search-map/`
+
+### method
+GET
+
+### parameters
+
+- `keyword`   
+`keyword` string으로 Map 테이블 name, description 필드에서 조회.
+
+### 반환
+검색에 일치하는 map 반환
+
+- author
+- name(지도 이름)
+- description(지도 설명)
+
 
 # Map
 Resource | GET | POST | PATCH | DELETE | 
