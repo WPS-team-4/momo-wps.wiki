@@ -1,4 +1,4 @@
-# Search
+# Search Place
 Resource | GET |
 --- | --- |
 /api/search/ | 장소 검색 |
