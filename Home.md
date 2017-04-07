@@ -81,7 +81,7 @@ POST
 - name
 - description
 
-## Map 조회
+## Map 리스트 조회
 
 ### 요청 주소
 `/api/map/`
