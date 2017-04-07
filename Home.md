@@ -109,7 +109,8 @@ GET
 - author
 - name(지도 이름)
 - description(지도 설명)
-- pin(해당 지도에 있는 pin)
+- pin(pk, author, name, place, map, pin_color)
+
 
 ## Map 수정
 
