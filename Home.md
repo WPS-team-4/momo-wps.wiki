@@ -96,7 +96,7 @@ map list 반환
 - name(지도 이름)
 - description(지도 설명)
 
-## Map Detail 조회
+## Map 세부정보 조회
 
 ### 요청 주소
 `/api/map/{mapID}`
