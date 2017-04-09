@@ -1,4 +1,3 @@
-# Map
 Resource | GET | POST | PATCH | DELETE | 
 --- | --- | --- | --- | --- |
 /map/ | 지도 리스트 | 지도 생성 | - | - |
