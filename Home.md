@@ -9,12 +9,17 @@ Resource | GET |
 ### method
 GET
 
-### parameters
-**optional(두 파라미터 중 하나를 받는다)**
+### body
+**optional(두 형식 중 하나를 받는다)**
 
-1. `lat, lng`    
+1. 위도/경도
+`lat: 37.605436`  
+`lng: 127.477265`
 지오코딩으로 `lat, lng`를 주소로 변환하여 Google api Text Search / 주소값 string으로 DB에서 Search
-2. `keyword`    
+
+2. 키워드
+`keyword: 신사동 카페`
+
 Google api Text Search / `keyword` string으로 DB에서 Search
 
 ### 반환
@@ -37,9 +42,9 @@ Resource | GET |
 ### method
 GET
 
-### parameters
+### body
 
-- `keyword`   
+- `keyword: 신사동 카페`   
 `keyword` string으로 Map 테이블 name, description 필드에서 조회 / User테이블 username 필드에서 조회
 
 ### 반환
@@ -68,11 +73,11 @@ Resource | GET | POST | PATCH | DELETE |
 ### method
 POST
 
-### parameters
+### body
 
-- name(지도 이름)
-- description(지도 설명)
-- is_private(공개 여부)
+- `name: 카페지도`
+- `description: 서울 조명이 좋은 카페 리스트`
+- `is_private: true or false`
 
 ### 반환
 생성된 map 객체를 반환한다. 
@@ -120,7 +125,7 @@ GET
 ### method
 PATCH
 
-### parameters
+### body
 **optional**
 
 - name
@@ -143,7 +148,7 @@ Resource | GET | POST | PATCH | DELETE |
 ### method
 POST
 
-### parameters
+### body
 
 
 ### 반환
@@ -170,9 +175,27 @@ Resource | GET | POST | PATCH | DELETE |
 /pin/ | 핀 리스트 | 핀 생성 | - | - |
 /pin/{pinId} | 해당 핀 세부정보 | - | 해당 핀 정보 수정 | 해당 핀 삭제 |
 
+## Pin 리스트 조회
+### 요청 주소
+`/api/pin/`
+
+### method
+GET
+
+### 반환
+
+- pk 
+- author
+- name(pin name)
+- place
+- map
+- pin_color
+
+
 ## Pin 생성
 ### 1. keyword 검색을 통한 Pin 생성
 ### 2. 지도 마킹을 통한 Pin 생성
+
 ### 요청 주소
 `/api/pin/`
 
@@ -180,5 +203,9 @@ Resource | GET | POST | PATCH | DELETE |
 POST
 
 ### 반환
-
-
+- pk 
+- author
+- name(pin name)
+- place
+- map
+- pin_color
